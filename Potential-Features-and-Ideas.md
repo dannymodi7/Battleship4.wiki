@@ -1,6 +1,6 @@
 # Features
 
 # Ideas
-- Display how many ships the player has destroyed. 
+- Display how many remaining ships the player and AI has 
 - Specify player and AI areas.
 - Change cell colour of destroyed ships to green

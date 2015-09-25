@@ -5,3 +5,4 @@
 - Specify player and AI areas.
 - Change cell colour of destroyed ships to green
 - Back button onscreen that functions like ESC
+- Replace surrender with Return to menu button
